@@ -1,3 +1,3 @@
 [[Meetings]]
 
-* Day One
+*[[Day One]]
