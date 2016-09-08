@@ -1,3 +1,1 @@
-[[Meetings]]
-
-*[[Day One]]
+[[Sep-8-2016]]
