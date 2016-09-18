@@ -1,5 +1,5 @@
 - neural networks
 - Artificial Neuron
-    - the perceptron
-    - the sigmoid neuron
+    - Perceptron
+    - Sigmoid neuron
 - stochastic gradient descent
