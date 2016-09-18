@@ -1,5 +1,5 @@
 - [[Neural Networks]]
-    -[[terms]]
+    - [[terms]]
 
 - [[Meeting Notes]]
     - [[Sep-8-2016]]
