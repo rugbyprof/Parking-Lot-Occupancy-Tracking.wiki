@@ -1,0 +1,5 @@
+- neural networks
+- Artificial Neuron
+    - the perceptron
+    - the sigmoid neuron
+- stochastic gradient descent
