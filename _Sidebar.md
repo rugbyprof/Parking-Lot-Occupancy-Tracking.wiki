@@ -1,2 +1,6 @@
-- [[Sep-8-2016]]
-- [[Sep-13-2016]]
+- [[Neural Networks]]
+    -[[terms]]
+
+- [[Meeting Notes]]
+    - [[Sep-8-2016]]
+    - [[Sep-13-2016]]
