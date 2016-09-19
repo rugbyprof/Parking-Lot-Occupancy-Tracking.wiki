@@ -1,5 +1,15 @@
-- neural networks
+- [[Neural network]]
+- Network Layers
+    - [[Input Layer]]
+        - [[Input Neurons]]
+    - [[Output Layer]]
+        - [[Output Neurons]]
+    - [[Middle Layer]]
+        - [[Hidden Layer]]
 - Artificial Neuron
     - [[Perceptron]]
     - [[Sigmoid neuron]]
-- stochastic gradient descent
+- Stochastic Gradient Descent
+- feedforward neural networks
+- recurrent neural networks
+- segmentation problem
